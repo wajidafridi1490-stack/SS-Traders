@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS Trader - Premium Heavy Machinery Parts</title>
+    <meta name="description" content="SS Trader - Buy and sell premium heavy machinery spare parts.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <h1>SS <span>Trader</span></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us(اباؤٹ)</a></li>
+            <li><a href="#products">Buy & Sell(خرید و فروخت)</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Powering Your Industry</h1>
+            <p class="fade-in delay-1">SS Trader (ایس ایس ٹریڈر)</p>
+            <div class="hero-buttons fade-in delay-2">
+                <a href="#products" class="btn btn-primary">Explore Parts</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Us <span>(اباؤٹ)</span></h2>
+            <div class="about-content grid-2">
+                <div class="about-image glass-card reveal">
+                    <!-- The owner image goes here -->
+                    <img src="owner.jpg" alt="Owner of SS Trader"
+                        onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800';">
+                </div>
+                <div class="about-text reveal delay-1">
+                    <h3>Leading the way in Machinery Parts</h3>
+                    <p>Welcome to <strong>SS Trader</strong>. We specialize in providing the highest quality spare
+                        parts for heavy machinery. With years of experience and a commitment to excellence, we ensure
+                        your business never stops moving.</p>
+                    <p>Our goal is to build long-lasting relationships with our clients by offering unmatched
+                        reliability, competitive pricing, and stellar customer support.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Quality Assured Parts</li>
+                        <li><i class="fas fa-check-circle"></i> Competitive Market Rates</li>
+                        <li><i class="fas fa-check-circle"></i> Trusted by Professionals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy & Sell (Products) Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Buy & Sell <span>(خرید و فروخت)</span></h2>
+            <p class="section-subtitle">Browse our top-quality heavy machinery components</p>
+
+            <div class="products-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card glass-card reveal">
+                    <div class="product-img">
+                        <img src="part1.png" alt="Logic Gear Drive Assembly"
+                            onerror="this.src='https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=600';">
+                        <div class="badge">For Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Logic Gear Drive Assembly</h3>
+                        <p>High-precision gear drive stack with complex linkage mechanism and pressure monitoring.</p>
+                        <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem;">₨ 150,000</h4>
+                        <button class="btn btn-outline order-btn" data-name="Logic Gear Drive Assembly" data-price="150000">Order Now (ارڈر ناؤ)</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card glass-card reveal delay-1">
+                    <div class="product-img">
+                        <img src="part2.png" alt="Power Cell & Piston"
+                            onerror="this.src='https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&q=80&w=600';">
+                        <div class="badge">For Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Power Cell & Piston Mechanism</h3>
+                        <p>Heavy-duty power cylinder featuring accumulator gas chamber and striking surface.</p>
+                        <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem;">₨ 85,000</h4>
+                        <button class="btn btn-outline order-btn" data-name="Power Cell & Piston Mechanism" data-price="85000">Order Now (ارڈر ناؤ)</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card glass-card reveal delay-2">
+                    <div class="product-img">
+                        <img src="part3.png" alt="Complete Breaker Assembly"
+                            onerror="this.src='https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=600';">
+                        <div class="badge">For Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Complete Breaker Assembly</h3>
+                        <p>Full breaker system with control valve stack, power cell, and impact tool (chisel).</p>
+                        <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem;">₨ 220,000</h4>
+                        <button class="btn btn-outline order-btn" data-name="Complete Breaker Assembly" data-price="220000">Order Now (ارڈر ناؤ)</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card glass-card reveal delay-3">
+                    <div class="product-img">
+                        <img src="part4.png" alt="Heavy duty Excavator Bucket"
+                            onerror="this.src='https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=600';">
+                        <div class="badge">For Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Heavy-Duty Excavator Bucket</h3>
+                        <p>Reinforced steel bucket designed for extreme digging conditions and rock handling.</p>
+                        <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem;">₨ 195,000</h4>
+                        <button class="btn btn-outline order-btn" data-name="Heavy-Duty Excavator Bucket" data-price="195000">Order Now (ارڈر ناؤ)</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card glass-card reveal delay-4">
+                    <div class="product-img">
+                        <img src="part5.png" alt="Industrial Hydraulic Pump"
+                            onerror="this.src='https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&q=80&w=600';">
+                        <div class="badge">For Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>High-Pressure Hydraulic Pump</h3>
+                        <p>Premium grade hydraulic pump offering maximum volumetric efficiency for heavy operations.</p>
+                        <h4 style="color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem;">₨ 135,000</h4>
+                        <button class="btn btn-outline order-btn" data-name="High-Pressure Hydraulic Pump" data-price="135000">Order Now (ارڈر ناؤ)</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container container-lg">
+            <h2 class="section-title">Contact Us <span>(رابطہ کریں)</span></h2>
+
+            <div class="contact-ultra-modern glass-card reveal">
+                <div class="contact-info-panel">
+                    <h3>Get In Touch With SS Trader</h3>
+                    <p>Ready to power up your machinery? We are here to provide top quality spare parts. Feel free to contact us anytime.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4>Call Us Now</h4>
+                                <span>+92 300 1234567</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <span>info@sstrader.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Visit Our Office</h4>
+                                <span>Shop #12, Heavy Machinery Market</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links-contact">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group-modern">
+                            <input type="text" id="name" placeholder=" " required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group-modern">
+                            <input type="email" id="email" placeholder=" " required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group-modern">
+                            <textarea id="message" rows="4" placeholder=" " required></textarea>
+                            <label for="message">How can we help you?</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Quantity Modal -->
+    <div id="orderModal" class="order-modal-overlay">
+        <div class="order-modal glass-card">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h3>Selected Item</h3>
+                <h4 id="modalProductName" class="modal-product-name">Product Name</h4>
+            </div>
+            
+            <div class="modal-body">
+                <div class="price-row">
+                    <span>Unit Price:</span>
+                    <span id="modalUnitPrice" class="highlight-price">₨ 0</span>
+                </div>
+                
+                <div class="quantity-section">
+                    <label>How many do you want to buy? (کتنا خریدنا ہے؟)</label>
+                    <div class="quantity-controls">
+                        <button type="button" class="qty-btn" id="qtyMinus"><i class="fas fa-minus"></i></button>
+                        <input type="number" id="productQuantity" value="1" min="1" max="99" readonly>
+                        <button type="button" class="qty-btn" id="qtyPlus"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <p class="qty-hint">Select the quantity you wish to order</p>
+                </div>
+
+                <div class="total-row">
+                    <span>Total Amount:</span>
+                    <span id="modalTotalPrice" class="total-price">₨ 0</span>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-primary w-100 btn-large" id="confirmOrderBtn">Proceed to Checkout <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; <span id="year"></span> SS Trader. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
